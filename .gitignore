@@ -1,0 +1,16 @@
+Library/
+Temp/
+Obj/
+Build/
+Logs/
+UserSettings/
+.memory/
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.suo
+*.tmp
+*.userprefs
+*.log
